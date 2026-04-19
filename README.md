@@ -1,1 +1,0 @@
-# vibecoding-prompt-demo-starter
